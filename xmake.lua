@@ -22,6 +22,7 @@ LUIOX_LIBCA_MODULES = "core,str,crypto,zip"
 
 includes("xmake/packages/libjbc.lua")
 
+set_version("0.3.4")
 set_languages("cxx17")
 add_rules("mode.debug", "mode.release")
 
