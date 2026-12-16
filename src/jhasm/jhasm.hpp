@@ -9,7 +9,7 @@
 
 namespace jhasm {
 
-/// @brief 返回当前 libjhasm 重写基线版本。
+/// @brief 返回 libjhasm 的版本号。
 /// @return 进程生命周期内有效的 UTF-8 静态字符串。
 const char* get_lib_version() noexcept;
 
