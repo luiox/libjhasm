@@ -1,8 +1,8 @@
 # libjhasm CI（Linux + Windows）
 #
-# 范围：libjhasm 静态库 + 往返冒烟（libjhasm_smoke，assemble/analyze/文本稳定/
-# 字节幂等）。依赖：libca 走 luiox-repo git 直连包（CI 显式注册）；libjbc 是
-# 仓内联包定义（xmake/packages/libjbc.lua），无需注册。模式对齐 luiox/libjbc/mjt 仓 CI。
+# 范围：libjhasm 静态库 + 往返冒烟（libjhasm_smoke，assemble/analyze/文本稳定/字节幂等）。
+# 依赖：libca 和 libjbc 都走 luiox-repo git 直连包，由 CI 显式注册。
+# 模式对齐 luiox/libjbc/mjt 仓 CI。
 
 name: CI
 
