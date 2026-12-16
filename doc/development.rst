@@ -10,10 +10,9 @@
 Windows 使用带 C++ 工具集的 Visual Studio 或 Build Tools，Linux 使用 GCC 或 Clang。
 持续集成在 Windows 和 Linux 上使用相同的 xmake 版本。
 
-首次在本地仓库构建时，注册 ``luiox-repo`` 获取 ``libca``。
-``xmake.lua`` 固定 ``libca`` 为 0.0.16，模块为 ``core,str,crypto,zip``。
-``libjbc`` 0.4.24 由仓内 ``xmake/packages/libjbc.lua`` 定义，固定到提交
-``82ce8bf7951c0bfd18ad12260fea7ba51ecbaae8``，与本库共用同一套 ``libca`` 配置。
+首次在本地仓库构建时，注册 ``luiox-repo`` 获取 ``libca`` 和 ``libjbc``。
+``xmake.lua`` 固定 ``libca`` 为 0.0.17，模块为 ``core,str,crypto,zip``。
+``xmake.lua`` 固定 ``libjbc`` 为 ``0.4.30``，词条在 ``luiox-repo`` 里。
 ``libca`` 是公开依赖，``libjbc`` 是静态库的私有实现依赖。
 
 Windows 静态库
