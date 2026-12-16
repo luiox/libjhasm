@@ -25,7 +25,7 @@ bool hasRawMarker(ca::str::Utf16StringRef source) noexcept
 
 const char* get_lib_version() noexcept
 {
-    return "0.3.0";
+    return "0.3.4";
 }
 
 const char* get_upstream_revision() noexcept
