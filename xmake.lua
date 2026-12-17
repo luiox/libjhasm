@@ -13,7 +13,7 @@
 -- 独立开发/CI 先执行：
 --   xmake repo --add luiox-repo https://github.com/luiox/luiox-repo.git
 
--- libca 的钉版版本和模块集，本文件的 add_requires 用这两个常量。
+-- libca 的钉版版本和模块集，本文件的 add_requires 和 add_requireconfs 用这两个常量。
 LUIOX_LIBCA_VERSION = "0.0.17"
 LUIOX_LIBCA_MODULES = "core,str,crypto,zip"
 
@@ -23,6 +23,8 @@ add_rules("mode.debug", "mode.release")
 
 add_requires("libjbc 0.4.30")
 add_requires("libca " .. LUIOX_LIBCA_VERSION, {configs = {modules = LUIOX_LIBCA_MODULES}})
+-- libjbc 的包词条给 libca 配的是 17 模块的超集，不覆盖的话链接图里会多出一个 libca 实例。
+add_requireconfs("libjbc.libca", {version = LUIOX_LIBCA_VERSION, configs = {modules = LUIOX_LIBCA_MODULES}, override = true})
 add_requires("gtest")
 
 option("with_tests")
